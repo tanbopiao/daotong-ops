@@ -1,0 +1,9 @@
+[project]
+name = "daotong_ops"
+version = "0.1.0"
+description = "道统算子谱（道统定名，一谱归宗）"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
