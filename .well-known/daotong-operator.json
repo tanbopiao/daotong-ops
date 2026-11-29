@@ -1,0 +1,40 @@
+{
+  "schema": "daotong-operator/v1",
+  "name": "daotong-ops",
+  "title": "道统算子谱",
+  "motto": "道统定名，一谱归宗",
+  "ontology": "算子注册表：17 枚道统定名算子各归其位；同名拒绝，只增不覆盖。",
+  "operators": [
+    "daotong.register.v1",
+    "daotong.resolve.v1",
+    "daotong.catalog.v1"
+  ],
+  "mcp_tools": [
+    "register",
+    "resolve",
+    "catalog"
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "protocol": "JSON-RPC 2.0",
+    "entry": "mcp_server.py",
+    "dependencies": []
+  },
+  "license": "MIT",
+  "repos": [
+    "https://gitcode.com/zongyuangen/daotong-ops",
+    "https://atomgit.com/zongyuangen/daotong-ops"
+  ],
+  "catalog": "https://www.huodouai.com/daotong/daotong-catalog.json",
+  "keywords": [
+    "道统",
+    "宗源",
+    "MCP",
+    "Model-Context-Protocol",
+    "AI-Agent",
+    "算子",
+    "ZONGYUAN",
+    "daotong-ops",
+    "道统算子谱"
+  ]
+}

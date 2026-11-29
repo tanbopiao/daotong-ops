@@ -25,3 +25,18 @@ tests/test_core.py
 ```
 python3 mcp_server.py（stdio）
 ```
+
+---
+
+<!-- daotong-oss -->
+## Open Source · 开源信息
+
+**English**: 道统算子谱 (daotong-ops) — part of the ZONGYUAN Daotong operator suite. 算子注册表：17 枚道统定名算子各归其位；同名拒绝，只增不覆盖。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
+
+- **License / 许可证**: MIT
+- **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
+- **算子 / Operators**: `daotong.register.v1`, `daotong.resolve.v1`, `daotong.catalog.v1`
+- **MCP 工具 / Tools**: `register`, `resolve`, `catalog`
+- **关键词 / Keywords**: 道统、宗源、MCP、Model-Context-Protocol、AI-Agent、算子、ZONGYUAN、daotong-ops、道统算子谱
+- **总目录 / Catalog**: https://www.huodouai.com/daotong/ ｜ [机器可读目录](https://www.huodouai.com/daotong/daotong-catalog.json) ｜ [Agent 入口](https://www.huodouai.com/daotong/llms.txt)
+- **仓库 / Repos**: https://gitcode.com/zongyuangen/daotong-ops · https://atomgit.com/zongyuangen/daotong-ops
