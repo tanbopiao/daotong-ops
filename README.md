@@ -1,5 +1,7 @@
 # 道统算子谱 · daotong-ops
 
+[中文](README.md) | English
+
 > 铭文：道统定名，一谱归宗
 
 ## 逻辑本体
