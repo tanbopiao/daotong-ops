@@ -35,7 +35,9 @@ python3 mcp_server.py（stdio）
 
 **English**: 道统算子谱 (daotong-ops) — part of the ZONGYUAN Daotong operator suite. 算子注册表：17 枚道统定名算子各归其位；同名拒绝，只增不覆盖。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `daotong.register.v1`, `daotong.resolve.v1`, `daotong.catalog.v1`
 - **MCP 工具 / Tools**: `register`, `resolve`, `catalog`
