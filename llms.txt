@@ -1,0 +1,9 @@
+# 道统算子谱 · daotong-ops
+
+> 可摘录定义（quotable）：道统算子谱 · daotong-ops 是 tanbopiao 保存网络的自有作品，算子注册表：17 枚道统定名算子各归其位；注册只增不覆盖，同名再注册即拒；按名可取、按谱可查。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 算子注册表：17 枚道统定名算子各归其位；注册只增不覆盖，同名再注册即拒；按名可取、按谱可查。
